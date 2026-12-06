@@ -1,10 +1,11 @@
 # Sleep Tracker privacy policy
 
-_Last updated November 30, 2026._
+_Last updated December 5, 2026._
 
-Sleep Tracker works entirely on your phone. It has no account, no ads and no
-analytics, and it can't connect to the internet. The developer never
-receives any of your data.
+Sleep Tracker works entirely on your phone. It has no account and no
+analytics. It only connects to the internet to show an ad when you choose to
+watch one for credits (see Ads). The developer never receives any of your
+data.
 
 ## Permissions
 
@@ -13,18 +14,22 @@ receives any of your data.
 - **Notifications**, so that notification can show.
 - **Health Connect** (optional): reading heart rate, sleep and blood oxygen,
   including nights from before you allowed access.
+- **Internet** and **advertising ID**, used only by Google AdMob to show an
+  ad you choose to watch.
 
 ## Sounds and the room
 
 While a night is running, the microphone is analyzed on the phone. Only short
 clips of detected sounds are saved, with how loud the room was each minute
-and, when Record light is on, how bright. They stay on this phone until you
-delete them or they reach the age set in Settings.
+and, when Record light is on, how bright. Each sound is named on the phone,
+such as a snore, a cough or a dog barking, by a model built into the app; no
+audio is sent anywhere to identify it. Recordings stay on this phone until
+you delete them or they reach the age set in Settings.
 
 ## Health data
 
 If you allow it, Sleep Tracker reads heart rate, sleep and blood oxygen from
-Health Connect to show them on the Statistics tab. It never writes to Health
+Health Connect to show them on each night's page. It never writes to Health
 Connect and doesn't keep a copy. You can disconnect at any time in
 Settings › Health data, or in the Health Connect app.
 
@@ -35,9 +40,29 @@ Health data is never used for advertising, never sold, and never shared by
 the app. It only leaves the phone in a sleep report, a picture of a night or
 a data export that you choose to share.
 
+## Ads
+
+Listening to a sound for the first time, sleep reports and data exports use
+credits. One credit unlocks two sounds; a report or export costs one credit
+per night in it, at most five. Credits are earned by watching rewarded
+video ads from Google AdMob, and are kept only on the phone. Ads and
+credits are only on Android for now.
+
+The app only connects to the internet when you choose to watch an ad. Google
+may then collect your device's advertising ID, IP address, and how you
+interact with the ad, as described in
+[Google's privacy policy](https://policies.google.com/technologies/partner-sites).
+Where the law requires it, such as in the EEA and UK, you are asked for
+consent before any ad is requested, and you can change your choice in
+Settings › Credits.
+
+Your recordings, nights, tags and health data are never sent to Google or
+to anyone else by the app, and are never used for advertising.
+
 ## Sharing
 
-Nothing leaves your phone unless you share it yourself, with an app you
+Apart from what an ad collects (see Ads), nothing leaves your phone unless
+you share it yourself, with an app you
 choose: a sound, a picture of a night or a week, a sleep report, a data
 export or a diagnostics report. The app makes each of these on the phone and
 hands it to the app you pick; it never sends anything anywhere itself. Once
@@ -76,18 +101,25 @@ Android's backup can include your settings, night log and night tags.
 Recordings, room levels and imported health data are left out of cloud
 backups.
 
-You can also save a backup file yourself, in Settings › Backup. It holds your
-recordings, room levels, night log, settings and imported blood oxygen, and
-goes only where you choose, such as the phone's storage or a cloud drive you
-pick. The app never uploads it. The file isn't encrypted, so keep it
-somewhere private. Restoring a backup replaces what is on the phone.
+You can also save a backup file yourself, in Settings › Backup. It holds the
+recordings you've unlocked, room levels, night log, settings and imported
+blood oxygen, and goes only where you choose, such as the phone's storage or
+a cloud drive you pick. Recordings you haven't unlocked are left out unless
+you choose to unlock them first, and you can also save a much smaller backup
+without any recordings. The app never uploads the file. It isn't
+encrypted, so keep it somewhere private. Restoring a backup replaces what is
+on the phone.
 
 ## Deleting your data
 
-Delete nights and sounds in the app, remove imported blood oxygen on the
-Statistics tab, or uninstall Sleep Tracker to remove everything it saved.
-Files you shared or backups you saved elsewhere are not removed; delete them
-where you put them.
+Delete nights, naps and sounds in the app, remove imported blood oxygen on
+the Insights tab, or uninstall Sleep Tracker to remove everything it saved.
+Deleting a night removes its recordings, room levels and listening times;
+deleting a nap removes its recordings and listening time. A delete can be
+undone for a few seconds, after which it is permanent. Watch data stays in
+Health Connect, where you can delete it in the Health Connect app. Files you
+shared or backups you saved elsewhere are not removed; delete them where you
+put them.
 
 ## Children
 
