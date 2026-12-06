@@ -1,8 +1,8 @@
-# Sleep Tracker privacy policy
+# Pisolino: Sleep and Sound Recorder privacy policy
 
-_Last updated December 5, 2026._
+_Last updated December 6, 2026._
 
-Sleep Tracker works entirely on your phone. It has no account and no
+Pisolino works entirely on your phone. It has no account and no
 analytics. It only connects to the internet to show an ad when you choose to
 watch one for credits (see Ads). The developer never receives any of your
 data.
@@ -28,7 +28,7 @@ you delete them or they reach the age set in Settings.
 
 ## Health data
 
-If you allow it, Sleep Tracker reads heart rate, sleep and blood oxygen from
+If you allow it, Pisolino reads heart rate, sleep and blood oxygen from
 Health Connect to show them on each night's page. It never writes to Health
 Connect and doesn't keep a copy. You can disconnect at any time in
 Settings › Health data, or in the Health Connect app.
@@ -89,7 +89,7 @@ The app, its sleep reports and its data exports only use watch data from
 while the app was listening, not from the rest of the day.
 
 To be shared, a file is written briefly to the app's own temporary storage,
-which only Sleep Tracker can read.
+which only Pisolino can read.
 
 The home-screen widget, if you add one, shows a line about last night on
 your home screen, such as how long you listened and how much snoring there
@@ -113,7 +113,7 @@ on the phone.
 ## Deleting your data
 
 Delete nights, naps and sounds in the app, remove imported blood oxygen on
-the Insights tab, or uninstall Sleep Tracker to remove everything it saved.
+the Insights tab, or uninstall Pisolino to remove everything it saved.
 Deleting a night removes its recordings, room levels and listening times;
 deleting a nap removes its recordings and listening time. A delete can be
 undone for a few seconds, after which it is permanent. Watch data stays in
@@ -123,7 +123,7 @@ put them.
 
 ## Children
 
-Sleep Tracker is not directed at children under 13.
+Pisolino is not directed at children under 13.
 
 ## Changes to this policy
 
