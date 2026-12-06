@@ -1,4 +1,4 @@
-# Pisolino: Sleep and Sound Recorder privacy policy
+# Pisolino: Sleep Sound Recorder privacy policy
 
 _Last updated December 6, 2026._
 
